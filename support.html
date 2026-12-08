@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Corpo Quest - pomoc / support</title>
+<style>
+/* Wspólny styl stron Corpo Quest: paleta gry (beż, ink, limonka). */
+:root { --paper:#E8DCC4; --ink:#1E1B22; --slate:#3D4250; --lime:#B6F03C; --card:#F3EBDA; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 -apple-system, "Segoe UI", system-ui, sans-serif;
+       padding:32px max(16px, env(safe-area-inset-left)) 64px; }
+main { max-width:720px; margin:0 auto; display:grid; gap:20px; }
+h1 { font:900 34px/1.1 ui-rounded, -apple-system, system-ui, sans-serif; margin:0; }
+h2 { font:800 21px/1.25 ui-rounded, -apple-system, system-ui, sans-serif; margin:8px 0 0; }
+.card { background:var(--card); border:3px solid var(--ink); border-radius:14px; padding:18px 20px; box-shadow:3px 4px 0 var(--ink); }
+.lang { display:flex; gap:10px; font-weight:700; }
+.lang a { color:var(--ink); }
+table { width:100%; border-collapse:collapse; font-size:15px; }
+th, td { text-align:left; padding:8px 6px; border-bottom:1px solid #C9BBA0; vertical-align:top; }
+mark { background:var(--lime); padding:0 4px; border-radius:4px; }
+.muted { color:var(--slate); font-size:14px; }
+a { color:#1F4FB8; }
+details { border-top:1px solid #C9BBA0; padding:10px 0; }
+summary { font-weight:700; cursor:pointer; }
+</style>
+</head>
+<body>
+<!-- Szablon strony wsparcia (App Store wymaga „Support URL”). Przed publikacją podmień pola <mark>…</mark>.
+     Adres hostingu wpisz raz w ios/Config/Site.xcconfig (KQ_SITE_URL); aplikacja otwiera <adres>/support.html. -->
+<main>
+  <div class="lang"><a href="#pl">Polski</a> · <a href="#en">English</a></div>
+
+  <section class="card" id="pl">
+    <h1>Corpo Quest - pomoc</h1>
+    <p>Utknąłeś na windzie albo Kawa nie dotarła? Napisz: <a href="mailto:info@jaceksamol.com">info@jaceksamol.com</a>. Odpowiadamy zwykle w ciągu 3 dni roboczych.</p>
+    <p class="muted">W wiadomości podaj imię postaci i model telefonu. Przy problemie z zakupem dołącz numer zamówienia z e-maila od Apple.</p>
+
+    <h2>Najczęstsze pytania</h2>
+    <details><summary>Gram jako gość. Jak nie stracić postaci?</summary>
+      <p>W grze: <b>Intranet → Ustawienia → Konto → przycisk Apple</b> (albo w Kawiarni, pod cennikiem). Po połączeniu postać i Kawa zostają na Twoim Apple ID i wrócą po zmianie telefonu. Konto gościa jest przypisane do jednego telefonu: bez połączenia postaci i zakupów nie da się przenieść.</p></details>
+    <details><summary>Kupiłem Kawę, ale jej nie widzę.</summary>
+      <p>Zamknij i otwórz grę z internetem - zakup potwierdzamy automatycznie przy następnym uruchomieniu. Możesz też wybrać <b>Przywróć zakupy</b> (Kawiarnia albo Intranet → Ustawienia → Rozliczenia). Jeśli po kilku minutach nadal jej nie ma, napisz do nas z numerem zamówienia Apple. Zwroty pieniędzy obsługuje Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Zwrot cofa to, co dał zakup (Kawę, benefit).</p></details>
+    <details><summary>Zmieniłem telefon. Gdzie są moja postać i Kawa?</summary>
+      <p>Na koncie gry. Zaloguj się na nowym telefonie tym samym Apple ID (Intranet → Ustawienia → Konto). Kawa i Pakiet Onboardingowy są zużywalne - nie wracają z App Store, ale są na koncie gry, więc po zalogowaniu zobaczysz je od razu. Konta gościa bez połączenia z Apple nie da się przenieść.</p></details>
+    <details><summary>Jak usunąć konto?</summary>
+      <p>W grze: <b>Intranet → Ustawienia → Usuń konto</b>. Usuwamy postać, przedmioty, waluty i historię, a dostęp przez „Zaloguj się przez Apple” odwołujemy w Apple. Tej operacji nie da się cofnąć, a pieniędzy za zakupy nie zwraca (zwroty: Apple).</p></details>
+    <details><summary>Ktoś ma obraźliwe imię w rankingu.</summary>
+      <p>W <b>Intranet → Ranking ocen</b> przytrzymaj wiersz i wybierz <b>Zgłoś obraźliwe imię</b>. Imię zgłoszone przez kilku graczy zmienia się automatycznie.</p></details>
+    <details><summary>Czy za Kawę można kupić przewagę?</summary>
+      <p>Nie. Kawa skraca czekanie (zadania, Nadgodziny, najbliższy termin), ale nie kupisz za nią statystyk ani przedmiotów. „Przyspiesz termin” w Ocenie okresowej daje najbliższy termin od razu, ale dziennego limitu ocen nie zwiększa.</p></details>
+
+    <p class="muted">Polityka prywatności: <a href="privacy.html">privacy.html</a> · Regulamin: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standardowa licencja Apple (EULA)</a></p>
+  </section>
+
+  <section class="card" id="en" lang="en">
+    <h1>Corpo Quest - support</h1>
+    <p>Stuck in the elevator or your Coffee didn't arrive? Write to <a href="mailto:info@jaceksamol.com">info@jaceksamol.com</a>. We usually reply within 3 business days.</p>
+    <p class="muted">Please include your character name and phone model. For purchase issues, add the order ID from Apple's receipt e-mail.</p>
+
+    <h2>FAQ</h2>
+    <details><summary>I play as a guest. How do I keep my character?</summary>
+      <p>In the game: <b>Intranet → Settings → Account → the Apple button</b> (or in the Coffee corner, under the price list). Your character and Coffee then stay with your Apple ID and come back on a new phone. A guest account lives on one phone: without linking, the character and purchases can't be moved.</p></details>
+    <details><summary>I bought Coffee but don't see it.</summary>
+      <p>Close and reopen the game while online - we confirm purchases automatically on the next launch. You can also tap <b>Restore Purchases</b> (Coffee corner, or Intranet → Settings → Expenses). If it's still missing after a few minutes, write to us with your Apple order ID. Refunds are handled by Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. A refund removes what the purchase gave (Coffee, a benefit).</p></details>
+    <details><summary>I changed phones. Where are my character and Coffee?</summary>
+      <p>On your game account. Sign in on the new phone with the same Apple ID (Intranet → Settings → Account). Coffee and the Onboarding Pack are consumables - they don't come back from the App Store, but they live on your game account, so you'll see them as soon as you sign in. A guest account that isn't linked to Apple can't be moved.</p></details>
+    <details><summary>How do I delete my account?</summary>
+      <p>In the game: <b>Intranet → Settings → Delete account</b>. We delete your character, items, currencies and history, and revoke Sign in with Apple access with Apple. This can't be undone and doesn't refund purchases (refunds: Apple).</p></details>
+    <details><summary>Someone in the ranking has an offensive name.</summary>
+      <p>In <b>Intranet → Review ranking</b>, long-press the row and choose <b>Report offensive name</b>. A name reported by several players is replaced automatically.</p></details>
+    <details><summary>Can Coffee buy an advantage?</summary>
+      <p>No. Coffee cuts waiting (tasks, Overtime, your next slot), but it can't buy stats or items. “Bring a slot forward” in the Performance Review gives you the next slot right away, but never raises the daily review limit.</p></details>
+
+    <p class="muted">Privacy policy: <a href="privacy.html">privacy.html</a> · Terms: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard licence (EULA)</a></p>
+  </section>
+</main>
+</body>
+</html>
